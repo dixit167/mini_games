@@ -1,0 +1,45 @@
+body{
+  overflow-x: hidden;
+}
+
+
+.game-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #a3d9a5, #ffffff);
+  position: relative;
+  overflow: hidden;
+}
+
+.scoreboard {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  z-index: 2;
+  display: flex;
+  gap: 20px;
+}
+
+.basket {
+  position: absolute;
+  bottom: 100px;
+  height: 200px;
+  width: 200px;
+  transition: left 0.1s ease;
+}
+
+.basket img {
+  height: 100%;
+  width: 100%;
+}
+
+.falling-item {
+  position: absolute;
+  top: 0;
+  height: 100px;
+  width: 100px;
+  z-index: 1;
+}
